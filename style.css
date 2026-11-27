@@ -1540,7 +1540,7 @@ body.drawer-open .nav__cta {
 }
 .hero .hero__visual:not(.hero__visual--poster) .hero__visual-frame {
   position: relative; inset: auto;
-  aspect-ratio: 941 / 720;
+  aspect-ratio: 941 / 800;
   border-radius: 200px 200px 28px 28px;
 }
 .hero .hero__visual:not(.hero__visual--poster) .hero__visual-frame img,
@@ -1548,7 +1548,7 @@ body.drawer-open .nav__cta {
 @media (max-width: 960px) {
   .hero .hero__visual:not(.hero__visual--poster) .hero__visual-frame { border-radius: 140px 140px 24px 24px; }
 }
-.hero .hero__visual:not(.hero__visual--poster) .hero__visual-deco--plumeria { display: none; }
+.hero .hero__visual:not(.hero__visual--poster) .hero__visual-deco { display: none; }
 @media (max-width: 960px) {
   .hero .hero__visual:not(.hero__visual--poster) .hero__visual-deco--leaves { display: none; }
   .hero .hero__visual:not(.hero__visual--poster) .hero__visual-badge { width: 76px; height: 76px; left: 8px; top: auto; bottom: -26px; }
