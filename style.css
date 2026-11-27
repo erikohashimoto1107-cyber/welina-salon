@@ -1540,11 +1540,11 @@ body.drawer-open .nav__cta {
 }
 .hero .hero__visual:not(.hero__visual--poster) .hero__visual-frame {
   position: relative; inset: auto;
-  aspect-ratio: 941 / 800;
+  aspect-ratio: 4 / 3;
   border-radius: 200px 200px 28px 28px;
 }
 .hero .hero__visual:not(.hero__visual--poster) .hero__visual-frame img,
-.hero .hero__visual:not(.hero__visual--poster) .hero__visual-video { object-position: center; }
+.hero .hero__visual:not(.hero__visual--poster) .hero__visual-video { object-position: 60% center; }
 @media (max-width: 960px) {
   .hero .hero__visual:not(.hero__visual--poster) .hero__visual-frame { border-radius: 140px 140px 24px 24px; }
 }
