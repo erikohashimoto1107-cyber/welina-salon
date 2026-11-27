@@ -238,7 +238,7 @@ body.drawer-open .nav__cta {
   margin-bottom: 12px;
 }
 .hero__name-main { display: block; font-size: 1.25em; }
-.hero__name-logo { display: block; width: min(100%, 360px); height: auto; margin: 4px 0 2px -6px; }
+.hero__name-logo { display: block; width: min(100%, 460px); height: auto; margin: 8px 0 14px -6px; }
 .hero__name-sub { display: block; white-space: nowrap; }
 .hero__type {
   font-family: var(--font-jp-serif);
