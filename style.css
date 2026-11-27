@@ -170,7 +170,7 @@ body.drawer-open .nav__cta {
   position: relative;
   min-height: 100vh;
   display: grid;
-  grid-template-columns: 1.1fr 1fr;
+  grid-template-columns: 1fr 1.25fr;
   align-items: center;
   padding: 120px 6vw 80px;
   background:
@@ -1552,4 +1552,10 @@ body.drawer-open .nav__cta {
 @media (max-width: 960px) {
   .hero .hero__visual:not(.hero__visual--poster) .hero__visual-deco--leaves { display: none; }
   .hero .hero__visual:not(.hero__visual--poster) .hero__visual-badge { width: 76px; height: 76px; left: 8px; top: auto; bottom: -26px; }
+}
+@media (min-width: 961px) {
+  .hero .hero__visual:not(.hero__visual--poster) .hero__visual-badge { left: -24px; bottom: -28px; width: 116px; height: 116px; }
+}
+@media (min-width: 961px) {
+  .hero__type { white-space: nowrap; font-size: clamp(15px, 1.55vw, 22px); letter-spacing: 0.04em; }
 }
