@@ -65,7 +65,7 @@
   <div class="hero__content reveal">
     <div class="hero__eyebrow">今日の私が、いちばん若い私。</div>
     <p class="hero__area">佐野市　リラクゼーションサロン</p>
-    <h1 class="hero__name"><span class="hero__name-main">Welina*</span> <span class="hero__name-sub">Lomilomi &amp; Beauty</span></h1>
+    <h1 class="hero__name"><img class="hero__name-logo" src="assets/logo-text.png" width="745" height="462" alt="Welina* Lomilomi &amp; Beauty" /></h1>
     <p class="hero__type">ロミロミ＆リラクゼーションフェイシャルサロン</p>
     <div class="hero__catch">がんばる40代・50代女性の、完全予約制プライベートサロン</div>
     <p class="hero__lede">
@@ -79,8 +79,9 @@
   </div>
 
   <!-- 【トップ画像の切り替え】
-       下の「hero__visual--poster」を消すと、元の写真（spa-body-2.jpg）に戻ります -->
-  <div class="hero__visual hero__visual--poster reveal">
+       ・今：hero-lomi.jpg（文字なしの写真）。元の写真に戻すときは下の2か所の hero-lomi.jpg を spa-body-2.jpg に
+       ・文字入りの画像にするときは、class に「hero__visual--poster」を足す -->
+  <div class="hero__visual reveal">
     <img class="hero__poster" src="assets/hero-poster.jpg" width="941" height="1672"
          alt="ロミロミで、大切なわたしを取り戻す。ハワイの伝統ある癒しの手技で、心と身体をゆるめ、本来の美しさを引き出します。" />
     <div class="hero__visual-frame">
@@ -88,12 +89,12 @@
            後で assets/hero.mp4 を置くだけで動画に切り替わります -->
       <video
         class="hero__visual-video"
-        poster="assets/spa-body-2.jpg"
+        poster="assets/hero-lomi.jpg"
         autoplay muted loop playsinline preload="none"
-        aria-label="ハワイアンスパ ボディトリートメント">
+        aria-label="ロミロミの施術でくつろぐ女性">
         <source src="assets/hero.mp4" type="video/mp4" />
         <!-- 動画非対応ブラウザ向けフォールバック -->
-        <img src="assets/spa-body-2.jpg" alt="ハワイアンスパ ボディトリートメント" />
+        <img src="assets/hero-lomi.jpg" alt="ロミロミの施術でくつろぐ女性" />
       </video>
     </div>
     <img class="hero__visual-deco hero__visual-deco--plumeria" src="assets/plumeria-white.png" alt="" aria-hidden="true" />
