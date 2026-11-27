@@ -1532,3 +1532,24 @@ body.drawer-open .nav__cta {
 @media (max-width: 960px) {
   .hero__visual-deco--plumeria { display: none; }
 }
+
+/* トップ写真：写真全体が見えるように（顔が大きくなりすぎない） */
+.hero .hero__visual:not(.hero__visual--poster) {
+  height: auto; min-height: 0;
+  align-self: center;
+}
+.hero .hero__visual:not(.hero__visual--poster) .hero__visual-frame {
+  position: relative; inset: auto;
+  aspect-ratio: 941 / 720;
+  border-radius: 200px 200px 28px 28px;
+}
+.hero .hero__visual:not(.hero__visual--poster) .hero__visual-frame img,
+.hero .hero__visual:not(.hero__visual--poster) .hero__visual-video { object-position: center; }
+@media (max-width: 960px) {
+  .hero .hero__visual:not(.hero__visual--poster) .hero__visual-frame { border-radius: 140px 140px 24px 24px; }
+}
+.hero .hero__visual:not(.hero__visual--poster) .hero__visual-deco--plumeria { display: none; }
+@media (max-width: 960px) {
+  .hero .hero__visual:not(.hero__visual--poster) .hero__visual-deco--leaves { display: none; }
+  .hero .hero__visual:not(.hero__visual--poster) .hero__visual-badge { width: 76px; height: 76px; left: 8px; top: auto; bottom: -26px; }
+}
