@@ -1409,7 +1409,7 @@ body.drawer-open .nav__cta {
 
   .about__grid { grid-template-columns: 1fr; gap: 40px; }
   .therapist__grid { grid-template-columns: 1fr; gap: 40px; }
-  .therapist__photo { aspect-ratio: 4/3; }
+  .therapist__photo { aspect-ratio: 3/4; max-width: 420px; margin: 0 auto; width: 100%; }
   .benefits__grid { grid-template-columns: 1fr; }
   .features__grid { grid-template-columns: repeat(2, 1fr); }
   .menu__grid { grid-template-columns: 1fr; }
