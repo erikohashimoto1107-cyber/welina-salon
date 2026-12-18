@@ -1583,3 +1583,8 @@ body.drawer-open .nav__cta {
 @media (max-width: 960px) {
   .cta__deco-br { width: 100px; bottom: 8px; right: 10px; }
 }
+
+/* パソコン：QRを足しても写真が下がらないよう、上にそろえる */
+@media (min-width: 961px) {
+  .hero .hero__visual:not(.hero__visual--poster) { align-self: start; margin-top: clamp(40px, 6vw, 90px); }
+}
