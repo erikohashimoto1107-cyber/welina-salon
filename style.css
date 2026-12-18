@@ -1582,6 +1582,7 @@ body.drawer-open .nav__cta {
 /* スマホ：予約案内の文字に花が重ならないようにする */
 @media (max-width: 960px) {
   .cta__deco-br { width: 100px; bottom: 8px; right: 10px; }
+  .cta__deco-tl { width: 100px; top: 8px; left: 10px; }
 }
 
 /* パソコン：QRを足しても写真が下がらないよう、上にそろえる */
